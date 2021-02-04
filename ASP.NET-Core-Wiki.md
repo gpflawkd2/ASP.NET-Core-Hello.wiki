@@ -1,1 +1,1 @@
-Welcome to the ASP.NET-Core-Hello wiki!
+Welcome to the ASP.NET Core Wiki
