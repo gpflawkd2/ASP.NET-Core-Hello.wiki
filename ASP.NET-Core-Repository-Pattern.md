@@ -120,7 +120,7 @@ public class Startup
 _HomeController.cs_
 
 ```cs
-[HttpPost]
+        [HttpPost]
         //사이트간 요청 위조 예방 > html페이지 Form의 Token 체크(recommend!!)
         [ValidateAntiForgeryToken]
         public IActionResult Student(StudentTeacherViewModel model)
