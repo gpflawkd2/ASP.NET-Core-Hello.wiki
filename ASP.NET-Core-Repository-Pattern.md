@@ -80,7 +80,7 @@ namespace MyApp.Data.Repositories
 
 ```cs
 public class Startup
-    {
+{
         private readonly IConfiguration _config;
 
         //ctor + Tab 2번 -> 생성자 생성
@@ -113,6 +113,7 @@ public class Startup
             //Mvc 실행
             services.AddMvc();
         }
+}
 ```
 
 #### 4. ~Controller.cs 에서 함수 호출
