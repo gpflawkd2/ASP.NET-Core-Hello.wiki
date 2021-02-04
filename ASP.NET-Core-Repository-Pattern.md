@@ -101,7 +101,7 @@ public class Startup
             });
 
             /*
-Scoped() 함수는 첫 번째 파라미터(ITeacherRepository)를 필요로 하는 곳에서 http 요청이 있을 때마다
+            Scoped() 함수는 첫 번째 파라미터(ITeacherRepository)를 필요로 하는 곳에서 http 요청이 있을 때마다
             instance를 생성하고 생성된 instance를 http 요청 안에서 계속 재사용하는 생명주기를 가지고 있음
             데이터 접근 컴포넌트에서 많이 쓰임
             */
