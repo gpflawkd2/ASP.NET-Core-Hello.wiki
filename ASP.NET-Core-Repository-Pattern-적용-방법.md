@@ -1,7 +1,8 @@
 #### 1. ~Repository.cs 파일 생성
+  
+_StudentRepository.cs_
 
-<pre>
-<code>
+```cs
 using MyApp.Models;
 using System;
 using System.Collections.Generic;
@@ -47,13 +48,19 @@ namespace MyApp.Data.Repositories
         }
     }
 }
-</code>
-</pre>
+```
 
 #### 2. Extract Interface -> Interface(I+Repository명.cs) 파일 생성
 
-<pre>
-<code>
+<img src="https://user-images.githubusercontent.com/25132148/106827930-ad318f80-66cc-11eb-9bd4-5680cf3b2444.png" width="50%" height="50%">
+   
+<img src="https://user-images.githubusercontent.com/25132148/106828212-16190780-66cd-11eb-9f00-418a8300ac6c.png" width="70%" height="60%">
+
+*****  
+
+_IStudentRepository.cs_
+
+```cs
 using System.Collections.Generic;
 using MyApp.Models;
 
@@ -67,13 +74,11 @@ namespace MyApp.Data.Repositories
         void Save();
     }
 }
-</code>
-</pre>
+```
 
 #### 3. Startup.cs 파일에 Interface Service 연동
 
-<pre>
-<code>
+```cs
 public class Startup
     {
         private readonly IConfiguration _config;
@@ -107,13 +112,13 @@ public class Startup
             //Mvc 실행
             services.AddMvc();
         }
-</code>
-</pre>
+```
 
 #### 4. ~Controller.cs 에서 함수 호출
 
-<pre>
-<code>
+_HomeController.cs_
+
+```cs
 [HttpPost]
         //사이트간 요청 위조 예방 > html페이지 Form의 Token 체크(recommend!!)
         [ValidateAntiForgeryToken]
@@ -135,5 +140,4 @@ public class Startup
             }
             return View();
         }
-</code>
-</pre>
+```
