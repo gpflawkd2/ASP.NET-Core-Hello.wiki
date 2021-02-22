@@ -3,6 +3,7 @@
 프로젝트 우클릭 > Open Command Line > Developer Command Prompt
 
 if 해당경로에 메뉴가 안보이는 경우
+
 -> https://marketplace.visualstudio.com/items?itemName=MadsKristensen.OpenCommandLine 에서 Visual Studio 확장프로그램 설치
 
 <img src="https://user-images.githubusercontent.com/25132148/108684073-bd06fb80-7535-11eb-9653-b25bae0aa946.png" width="70%" height="70%">
