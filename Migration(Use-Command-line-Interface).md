@@ -9,7 +9,7 @@ if 해당경로에 메뉴가 안보이는 경우
 <img src="https://user-images.githubusercontent.com/25132148/108684073-bd06fb80-7535-11eb-9653-b25bae0aa946.png" width="70%" height="70%">
 
 
-#### 2.Command-line Tool 실행
+#### 2.Command Prompt 실행
 
 dotnet ef 명령어 입력 -> Command-line Tool 정상 설치 여부 확인
 
