@@ -34,24 +34,24 @@ if 해당경로에 메뉴가 안보이는 경우
 
 -> https://marketplace.visualstudio.com/items?itemName=MadsKristensen.OpenCommandLine 에서 Visual Studio 확장프로그램 설치
 
-<img src="https://user-images.githubusercontent.com/25132148/108684073-bd06fb80-7535-11eb-9653-b25bae0aa946.png" width="65%" height="65%">
+<img src="https://user-images.githubusercontent.com/25132148/108684073-bd06fb80-7535-11eb-9653-b25bae0aa946.png" width="55%" height="55%">
 
 
 #### 3.Command Prompt 실행
 
 dotnet ef 명령어 입력 -> Command-line Tool 정상 설치 여부 확인
 
-<img src="https://user-images.githubusercontent.com/25132148/108685295-54b91980-7537-11eb-8403-0cb5e04e4a67.png" width="70%" height="70%">
+<img src="https://user-images.githubusercontent.com/25132148/108685295-54b91980-7537-11eb-8403-0cb5e04e4a67.png" width="80%" height="80%">
 
 
 #### 4.dotnet ef migrations add +Migration명 입력 :Migration Code 생성
 
-<img src="https://user-images.githubusercontent.com/25132148/108788937-71e3fb80-75bc-11eb-97fc-66ed28b5f08b.png" width="70%" height="70%">
+<img src="https://user-images.githubusercontent.com/25132148/108788937-71e3fb80-75bc-11eb-97fc-66ed28b5f08b.png" width="80%" height="80%">
 
 *****
 실행 완료 후 Migrations 폴더 생성됨
 
-<img src="https://user-images.githubusercontent.com/25132148/108789029-b40d3d00-75bc-11eb-8e86-dd9b0bbe7362.png" width="60%" height="60%">
+<img src="https://user-images.githubusercontent.com/25132148/108789029-b40d3d00-75bc-11eb-8e86-dd9b0bbe7362.png" width="50%" height="50%">
 
 
 
