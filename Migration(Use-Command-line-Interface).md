@@ -50,9 +50,15 @@ dotnet ef 명령어 입력 -> Command-line Tool 정상 설치 여부 확인
 *****
 실행 완료 후 Migrations 폴더 생성됨
 
+ - ~ContextModelSnapShot.cs: dotnet ef migrations add ~ 최초 실행 시 한번만 생성되며, 추후 해당 명령어 실행 시마다 업데이트 되는 파일
+
 <img src="https://user-images.githubusercontent.com/25132148/108789029-b40d3d00-75bc-11eb-8e86-dd9b0bbe7362.png" width="40%" height="40%">
 
+#### 5.dotnet ef database update :생성된 Migration Code를 사용하여 DB Table 생성
 
+<img src="https://user-images.githubusercontent.com/25132148/108789832-8b864280-75be-11eb-96be-c660df7e61db.png" width="80%" height="80%">
+
+<img src="https://user-images.githubusercontent.com/25132148/108790277-a1483780-75bf-11eb-8c5b-9863c8ca5c38.png" width="45%" height="45%">
 
 
 
