@@ -16,7 +16,6 @@ namespace MyApp.Data
 {
     public class MyAppContext : DbContext
     {
-        //ctor + Tab 2번 -> 생성자 생성
         public MyAppContext(DbContextOptions options) : base(options) { }
 
         //DataBase Table로 매핑
@@ -51,7 +50,7 @@ dotnet ef 명령어 입력 -> Command-line Tool 정상 설치 여부 확인
 *****
 실행 완료 후 Migrations 폴더 생성됨
 
-<img src="https://user-images.githubusercontent.com/25132148/108789029-b40d3d00-75bc-11eb-8e86-dd9b0bbe7362.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/25132148/108789029-b40d3d00-75bc-11eb-8e86-dd9b0bbe7362.png" width="40%" height="40%">
 
 
 
