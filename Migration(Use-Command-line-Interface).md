@@ -58,7 +58,7 @@ dotnet ef 명령어 입력 -> Command-line Tool 정상 설치 여부 확인
 
 <img src="https://user-images.githubusercontent.com/25132148/108789832-8b864280-75be-11eb-96be-c660df7e61db.png" width="80%" height="80%">
 
-<img src="https://user-images.githubusercontent.com/25132148/108790277-a1483780-75bf-11eb-8c5b-9863c8ca5c38.png" width="45%" height="45%">
+<img src="https://user-images.githubusercontent.com/25132148/108790277-a1483780-75bf-11eb-8c5b-9863c8ca5c38.png" width="50%" height="50%">
 
 
 
