@@ -32,7 +32,6 @@ namespace MyApp.Models
     }
 }
 ```
-
 *****
 
 _/Models/Teacher.cs_
