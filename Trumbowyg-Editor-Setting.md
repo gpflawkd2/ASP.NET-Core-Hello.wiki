@@ -4,7 +4,7 @@ wwwroot 우클릭 > Add > Client-Side Library
 
 <img src="https://user-images.githubusercontent.com/25132148/110558021-18b3c480-8185-11eb-883f-0957bed1006a.png" width="55%" height="55%">
 
-#### 2.Library에서 Trwmbowyg 검색 -> Install
+#### 2.Library에서 Trumbowyg 검색 -> Install
 
 <img src="https://user-images.githubusercontent.com/25132148/110558124-4993f980-8185-11eb-9ca0-d9b69924e965.png" width="60%" height="60%">
 
