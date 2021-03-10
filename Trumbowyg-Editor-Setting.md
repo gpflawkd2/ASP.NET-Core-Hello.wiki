@@ -2,7 +2,7 @@
 
 wwwroot 우클릭 > Add > Client-Side Library
 
-<img src="https://user-images.githubusercontent.com/25132148/110558021-18b3c480-8185-11eb-883f-0957bed1006a.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/25132148/110558021-18b3c480-8185-11eb-883f-0957bed1006a.png" width="55%" height="55%">
 
 #### 2.Library에서 Trwmbowyg 검색 -> Install
 
@@ -12,4 +12,4 @@ wwwroot 우클릭 > Add > Client-Side Library
 
 wwwroot > Trumbowyg 폴더 생성됨
 
-<img src="https://user-images.githubusercontent.com/25132148/110558271-84962d00-8185-11eb-98d3-9906d99489ac.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/25132148/110558271-84962d00-8185-11eb-98d3-9906d99489ac.png" width="40%" height="40%">
